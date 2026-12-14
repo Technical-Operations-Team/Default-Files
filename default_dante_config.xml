@@ -1,0 +1,1371 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<preset version="3.0.0">
+    <name>MAIN</name>
+    <description>Dante Controller preset</description>
+    <device>
+        <captureInfo>
+            <device_name/>
+            <device_redundancy/>
+            <interface_ipv4_addresses/>
+            <device_samplerate/>
+            <device_unicast_latency/>
+            <rtp/>
+            <clock/>
+            <clock_priority/>
+            <device_external_word_clock/>
+            <txchannel_names/>
+            <txflows/>
+            <rxchannel_names/>
+            <rxchannel_subscriptions/>
+            <rxflows/>
+        </captureInfo>
+        <name>AllenHth-Avantis</name>
+        <default_name>AllenHth-1216a7</default_name>
+        <instance_id>
+            <device_id>0004C4FFFE1216A7</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>416C6C656E487468</manufacturer_id>
+        <manufacturer_name>AllenHeath</manufacturer_name>
+        <model_id>5A54000000000005</model_id>
+        <model_name>Dante64-V3</model_name>
+        <model_version>1.0.2</model_version>
+        <device_type>5A796E7148430000</device_type>
+        <device_type_string>DanteIP-Zynq-HC</device_type_string>
+        <friendly_name>AllenHth-Avantis</friendly_name>
+        <redundancy value="false"/>
+        <preferred_master value="false"/>
+        <external_word_clock value="false"/>
+        <samplerate>48000</samplerate>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="dynamic"/>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>03</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>04</label>
+        </txchannel>
+        <txchannel danteId="5" mediaType="audio">
+            <label>05</label>
+        </txchannel>
+        <txchannel danteId="6" mediaType="audio">
+            <label>06</label>
+        </txchannel>
+        <txchannel danteId="7" mediaType="audio">
+            <label>07</label>
+        </txchannel>
+        <txchannel danteId="8" mediaType="audio">
+            <label>08</label>
+        </txchannel>
+        <txchannel danteId="9" mediaType="audio">
+            <label>09</label>
+        </txchannel>
+        <txchannel danteId="10" mediaType="audio">
+            <label>10</label>
+        </txchannel>
+        <txchannel danteId="11" mediaType="audio">
+            <label>11</label>
+        </txchannel>
+        <txchannel danteId="12" mediaType="audio">
+            <label>12</label>
+        </txchannel>
+        <txchannel danteId="13" mediaType="audio">
+            <label>13</label>
+        </txchannel>
+        <txchannel danteId="14" mediaType="audio">
+            <label>14</label>
+        </txchannel>
+        <txchannel danteId="15" mediaType="audio">
+            <label>15</label>
+        </txchannel>
+        <txchannel danteId="16" mediaType="audio">
+            <label>16</label>
+        </txchannel>
+        <txchannel danteId="17" mediaType="audio">
+            <label>17</label>
+        </txchannel>
+        <txchannel danteId="18" mediaType="audio">
+            <label>18</label>
+        </txchannel>
+        <txchannel danteId="19" mediaType="audio">
+            <label>19</label>
+        </txchannel>
+        <txchannel danteId="20" mediaType="audio">
+            <label>20</label>
+        </txchannel>
+        <txchannel danteId="21" mediaType="audio">
+            <label>21</label>
+        </txchannel>
+        <txchannel danteId="22" mediaType="audio">
+            <label>22</label>
+        </txchannel>
+        <txchannel danteId="23" mediaType="audio">
+            <label>23</label>
+        </txchannel>
+        <txchannel danteId="24" mediaType="audio">
+            <label>24</label>
+        </txchannel>
+        <txchannel danteId="25" mediaType="audio">
+            <label>25</label>
+        </txchannel>
+        <txchannel danteId="26" mediaType="audio">
+            <label>26</label>
+        </txchannel>
+        <txchannel danteId="27" mediaType="audio">
+            <label>27</label>
+        </txchannel>
+        <txchannel danteId="28" mediaType="audio">
+            <label>28</label>
+        </txchannel>
+        <txchannel danteId="29" mediaType="audio">
+            <label>29</label>
+        </txchannel>
+        <txchannel danteId="30" mediaType="audio">
+            <label>30</label>
+        </txchannel>
+        <txchannel danteId="31" mediaType="audio">
+            <label>31</label>
+        </txchannel>
+        <txchannel danteId="32" mediaType="audio">
+            <label>32</label>
+        </txchannel>
+        <txchannel danteId="33" mediaType="audio">
+            <label>33</label>
+        </txchannel>
+        <txchannel danteId="34" mediaType="audio">
+            <label>34</label>
+        </txchannel>
+        <txchannel danteId="35" mediaType="audio">
+            <label>35</label>
+        </txchannel>
+        <txchannel danteId="36" mediaType="audio">
+            <label>36</label>
+        </txchannel>
+        <txchannel danteId="37" mediaType="audio">
+            <label>37</label>
+        </txchannel>
+        <txchannel danteId="38" mediaType="audio">
+            <label>38</label>
+        </txchannel>
+        <txchannel danteId="39" mediaType="audio">
+            <label>39</label>
+        </txchannel>
+        <txchannel danteId="40" mediaType="audio">
+            <label>40</label>
+        </txchannel>
+        <txchannel danteId="41" mediaType="audio">
+            <label>41</label>
+        </txchannel>
+        <txchannel danteId="42" mediaType="audio">
+            <label>42</label>
+        </txchannel>
+        <txchannel danteId="43" mediaType="audio">
+            <label>43</label>
+        </txchannel>
+        <txchannel danteId="44" mediaType="audio">
+            <label>44</label>
+        </txchannel>
+        <txchannel danteId="45" mediaType="audio">
+            <label>45</label>
+        </txchannel>
+        <txchannel danteId="46" mediaType="audio">
+            <label>46</label>
+        </txchannel>
+        <txchannel danteId="47" mediaType="audio">
+            <label>47</label>
+        </txchannel>
+        <txchannel danteId="48" mediaType="audio">
+            <label>48</label>
+        </txchannel>
+        <txchannel danteId="49" mediaType="audio">
+            <label>49</label>
+        </txchannel>
+        <txchannel danteId="50" mediaType="audio">
+            <label>50</label>
+        </txchannel>
+        <txchannel danteId="51" mediaType="audio">
+            <label>51</label>
+        </txchannel>
+        <txchannel danteId="52" mediaType="audio">
+            <label>52</label>
+        </txchannel>
+        <txchannel danteId="53" mediaType="audio">
+            <label>53</label>
+        </txchannel>
+        <txchannel danteId="54" mediaType="audio">
+            <label>54</label>
+        </txchannel>
+        <txchannel danteId="55" mediaType="audio">
+            <label>55</label>
+        </txchannel>
+        <txchannel danteId="56" mediaType="audio">
+            <label>56</label>
+        </txchannel>
+        <txchannel danteId="57" mediaType="audio">
+            <label>57</label>
+        </txchannel>
+        <txchannel danteId="58" mediaType="audio">
+            <label>58</label>
+        </txchannel>
+        <txchannel danteId="59" mediaType="audio">
+            <label>59</label>
+        </txchannel>
+        <txchannel danteId="60" mediaType="audio">
+            <label>60</label>
+        </txchannel>
+        <txchannel danteId="61" mediaType="audio">
+            <label>61</label>
+        </txchannel>
+        <txchannel danteId="62" mediaType="audio">
+            <label>62</label>
+        </txchannel>
+        <txchannel danteId="63" mediaType="audio">
+            <label>63</label>
+        </txchannel>
+        <txchannel danteId="64" mediaType="audio">
+            <label>64</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>01</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>02</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="3" mediaType="audio">
+            <name>03</name>
+            <subscribed_channel>03</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="4" mediaType="audio">
+            <name>04</name>
+            <subscribed_channel>04</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="5" mediaType="audio">
+            <name>05</name>
+            <subscribed_channel>05</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="6" mediaType="audio">
+            <name>06</name>
+            <subscribed_channel>06</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="7" mediaType="audio">
+            <name>07</name>
+            <subscribed_channel>07</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="8" mediaType="audio">
+            <name>08</name>
+            <subscribed_channel>08</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="9" mediaType="audio">
+            <name>09</name>
+            <subscribed_channel>09</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="10" mediaType="audio">
+            <name>10</name>
+            <subscribed_channel>10</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="11" mediaType="audio">
+            <name>11</name>
+            <subscribed_channel>11</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="12" mediaType="audio">
+            <name>12</name>
+            <subscribed_channel>12</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="13" mediaType="audio">
+            <name>13</name>
+            <subscribed_channel>13</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="14" mediaType="audio">
+            <name>14</name>
+            <subscribed_channel>14</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="15" mediaType="audio">
+            <name>15</name>
+            <subscribed_channel>15</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="16" mediaType="audio">
+            <name>16</name>
+            <subscribed_channel>16</subscribed_channel>
+            <subscribed_device>DT168-1-16</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="17" mediaType="audio">
+            <name>17</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="18" mediaType="audio">
+            <name>18</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="19" mediaType="audio">
+            <name>19</name>
+            <subscribed_channel>03</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="20" mediaType="audio">
+            <name>20</name>
+            <subscribed_channel>04</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="21" mediaType="audio">
+            <name>21</name>
+            <subscribed_channel>05</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="22" mediaType="audio">
+            <name>22</name>
+            <subscribed_channel>06</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="23" mediaType="audio">
+            <name>23</name>
+            <subscribed_channel>07</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="24" mediaType="audio">
+            <name>24</name>
+            <subscribed_channel>08</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="25" mediaType="audio">
+            <name>25</name>
+            <subscribed_channel>09</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="26" mediaType="audio">
+            <name>26</name>
+            <subscribed_channel>10</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="27" mediaType="audio">
+            <name>27</name>
+            <subscribed_channel>11</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="28" mediaType="audio">
+            <name>28</name>
+            <subscribed_channel>12</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="29" mediaType="audio">
+            <name>29</name>
+            <subscribed_channel>13</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="30" mediaType="audio">
+            <name>30</name>
+            <subscribed_channel>14</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="31" mediaType="audio">
+            <name>31</name>
+            <subscribed_channel>15</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="32" mediaType="audio">
+            <name>32</name>
+            <subscribed_channel>16</subscribed_channel>
+            <subscribed_device>DT168-17-32</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="33" mediaType="audio">
+            <name>33</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>AMX-ENC-WP-Booth</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="34" mediaType="audio">
+            <name>34</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>AMX-ENC-WP-Booth</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="35" mediaType="audio">
+            <name>35</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>AMX-ENC-WP-Cafe</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="36" mediaType="audio">
+            <name>36</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>AMX-ENC-WP-Cafe</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="37" mediaType="audio">
+            <name>37</name>
+            <subscribed_channel>09 Software-Dante-TX-1</subscribed_channel>
+            <subscribed_device>Core-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="38" mediaType="audio">
+            <name>38</name>
+            <subscribed_channel>10 Software-Dante-TX-1</subscribed_channel>
+            <subscribed_device>Core-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="39" mediaType="audio">
+            <name>39</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>AMX-ENC-WP-TA</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="40" mediaType="audio">
+            <name>40</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>AMX-ENC-WP-TA</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="41" mediaType="audio">
+            <name>41</name>
+        </rxchannel>
+        <rxchannel danteId="42" mediaType="audio">
+            <name>42</name>
+            <subscribed_channel>12 Software-Dante-TX-1</subscribed_channel>
+            <subscribed_device>Core-GYMNASIUM</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="43" mediaType="audio">
+            <name>43</name>
+            <subscribed_channel>11 Software-Dante-TX-1</subscribed_channel>
+            <subscribed_device>Core-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="44" mediaType="audio">
+            <name>44</name>
+        </rxchannel>
+        <rxchannel danteId="45" mediaType="audio">
+            <name>45</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>AMX-ENC-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="46" mediaType="audio">
+            <name>46</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>AMX-ENC-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="47" mediaType="audio">
+            <name>47</name>
+        </rxchannel>
+        <rxchannel danteId="48" mediaType="audio">
+            <name>48</name>
+        </rxchannel>
+        <rxchannel danteId="49" mediaType="audio">
+            <name>49</name>
+        </rxchannel>
+        <rxchannel danteId="50" mediaType="audio">
+            <name>50</name>
+        </rxchannel>
+        <rxchannel danteId="51" mediaType="audio">
+            <name>51</name>
+        </rxchannel>
+        <rxchannel danteId="52" mediaType="audio">
+            <name>52</name>
+        </rxchannel>
+        <rxchannel danteId="53" mediaType="audio">
+            <name>53</name>
+        </rxchannel>
+        <rxchannel danteId="54" mediaType="audio">
+            <name>54</name>
+        </rxchannel>
+        <rxchannel danteId="55" mediaType="audio">
+            <name>55</name>
+        </rxchannel>
+        <rxchannel danteId="56" mediaType="audio">
+            <name>56</name>
+        </rxchannel>
+        <rxchannel danteId="57" mediaType="audio">
+            <name>57</name>
+        </rxchannel>
+        <rxchannel danteId="58" mediaType="audio">
+            <name>58</name>
+        </rxchannel>
+        <rxchannel danteId="59" mediaType="audio">
+            <name>59</name>
+        </rxchannel>
+        <rxchannel danteId="60" mediaType="audio">
+            <name>60</name>
+        </rxchannel>
+        <rxchannel danteId="61" mediaType="audio">
+            <name>61</name>
+        </rxchannel>
+        <rxchannel danteId="62" mediaType="audio">
+            <name>62</name>
+        </rxchannel>
+        <rxchannel danteId="63" mediaType="audio">
+            <name>63</name>
+        </rxchannel>
+        <rxchannel danteId="64" mediaType="audio">
+            <name>64</name>
+        </rxchannel>
+        <rtp>
+            <interop_mode>none</interop_mode>
+            <aes67_multicast_address_prefix>4014276608</aes67_multicast_address_prefix>
+        </rtp>
+        <clock>
+            <subdomain_name>_DFLT</subdomain_name>
+            <v1_unicast_delay_requests>false</v1_unicast_delay_requests>
+            <v2_unicast_delay_requests>false</v2_unicast_delay_requests>
+            <v1_enabled>true</v1_enabled>
+            <v2_enabled>false</v2_enabled>
+        </clock>
+        <clock_priority>
+            <preferred>false</preferred>
+            <follower_only>false</follower_only>
+        </clock_priority>
+    </device>
+    <device>
+        <captureInfo>
+            <device_name/>
+            <device_samplerate/>
+            <device_encoding/>
+            <device_unicast_latency/>
+            <clock/>
+            <txchannel_names/>
+            <txflows/>
+            <rxchannel_names/>
+            <rxchannel_subscriptions/>
+            <rxflows/>
+        </captureInfo>
+        <name>AMX-DEC-Projector</name>
+        <default_name>AMX-DEC-8be5aa</default_name>
+        <instance_id>
+            <device_id>00190BFFFE8BE5AA</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>4861726D616E0000</manufacturer_id>
+        <manufacturer_name>HARMAN Professional</manufacturer_name>
+        <model_id>4E53657269657300</model_id>
+        <model_name>AMX N2622SA</model_name>
+        <model_version>2.0.0</model_version>
+        <device_type>41565841524D3332</device_type>
+        <device_type_string>Dante AV-X</device_type_string>
+        <friendly_name>AMX-DEC-Projector</friendly_name>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>3000</unicast_latency>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>01</name>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>02</name>
+        </rxchannel>
+        <clock>
+            <subdomain_name>_DFLT</subdomain_name>
+            <v1_unicast_delay_requests>false</v1_unicast_delay_requests>
+            <v2_unicast_delay_requests>false</v2_unicast_delay_requests>
+            <v1_enabled>true</v1_enabled>
+            <v2_enabled>false</v2_enabled>
+        </clock>
+    </device>
+    <device>
+        <captureInfo>
+            <device_name/>
+            <device_samplerate/>
+            <device_encoding/>
+            <device_unicast_latency/>
+            <clock/>
+            <txchannel_names/>
+            <txflows/>
+            <rxchannel_names/>
+            <rxchannel_subscriptions/>
+            <rxflows/>
+        </captureInfo>
+        <name>AMX-DEC-TV1</name>
+        <default_name>AMX-DEC-8be5a4</default_name>
+        <instance_id>
+            <device_id>00190BFFFE8BE5A4</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>4861726D616E0000</manufacturer_id>
+        <manufacturer_name>HARMAN Professional</manufacturer_name>
+        <model_id>4E53657269657300</model_id>
+        <model_name>AMX N2622SA</model_name>
+        <model_version>2.0.0</model_version>
+        <device_type>41565841524D3332</device_type>
+        <device_type_string>Dante AV-X</device_type_string>
+        <friendly_name>AMX-DEC-TV1</friendly_name>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>3000</unicast_latency>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>01</name>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>02</name>
+        </rxchannel>
+        <clock>
+            <subdomain_name>_DFLT</subdomain_name>
+            <v1_unicast_delay_requests>false</v1_unicast_delay_requests>
+            <v2_unicast_delay_requests>false</v2_unicast_delay_requests>
+            <v1_enabled>true</v1_enabled>
+            <v2_enabled>false</v2_enabled>
+        </clock>
+    </device>
+    <device>
+        <captureInfo>
+            <device_name/>
+            <device_samplerate/>
+            <device_encoding/>
+            <device_unicast_latency/>
+            <clock/>
+            <txchannel_names/>
+            <txflows/>
+            <rxchannel_names/>
+            <rxchannel_subscriptions/>
+            <rxflows/>
+        </captureInfo>
+        <name>AMX-DEC-TV2</name>
+        <default_name>AMX-DEC-8bdbe2</default_name>
+        <instance_id>
+            <device_id>00190BFFFE8BDBE2</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>4861726D616E0000</manufacturer_id>
+        <manufacturer_name>HARMAN Professional</manufacturer_name>
+        <model_id>4E53657269657300</model_id>
+        <model_name>AMX N2622SA</model_name>
+        <model_version>2.0.0</model_version>
+        <device_type>41565841524D3332</device_type>
+        <device_type_string>Dante AV-X</device_type_string>
+        <friendly_name>AMX-DEC-TV2</friendly_name>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>3000</unicast_latency>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>01</name>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>02</name>
+        </rxchannel>
+        <clock>
+            <subdomain_name>_DFLT</subdomain_name>
+            <v1_unicast_delay_requests>false</v1_unicast_delay_requests>
+            <v2_unicast_delay_requests>false</v2_unicast_delay_requests>
+            <v1_enabled>true</v1_enabled>
+            <v2_enabled>false</v2_enabled>
+        </clock>
+    </device>
+    <device>
+        <captureInfo>
+            <device_name/>
+            <device_samplerate/>
+            <device_encoding/>
+            <device_unicast_latency/>
+            <rtp/>
+            <clock/>
+            <clock_priority/>
+            <txchannel_names/>
+            <txflows/>
+            <rxchannel_names/>
+            <rxchannel_subscriptions/>
+            <rxflows/>
+        </captureInfo>
+        <name>AMX-ENC-Stage</name>
+        <default_name>AMX-ENC-8c55bc</default_name>
+        <instance_id>
+            <device_id>00190BFFFE8C55BC</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>4861726D616E0000</manufacturer_id>
+        <manufacturer_name>HARMAN Professional</manufacturer_name>
+        <model_id>4E32363132000000</model_id>
+        <model_name>AMX N2612S</model_name>
+        <model_version>2.0.0</model_version>
+        <device_type>41565841524D3332</device_type>
+        <device_type_string>Dante AV-X</device_type_string>
+        <friendly_name>AMX-ENC-Stage</friendly_name>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>4000</unicast_latency>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <rtp>
+            <interop_mode>none</interop_mode>
+            <aes67_multicast_address_prefix>4014276608</aes67_multicast_address_prefix>
+        </rtp>
+        <clock>
+            <subdomain_name>_DFLT</subdomain_name>
+            <v1_unicast_delay_requests>false</v1_unicast_delay_requests>
+            <v2_unicast_delay_requests>false</v2_unicast_delay_requests>
+            <v1_enabled>true</v1_enabled>
+            <v2_enabled>false</v2_enabled>
+        </clock>
+        <clock_priority/>
+    </device>
+    <device>
+        <captureInfo>
+            <device_name/>
+            <device_samplerate/>
+            <device_encoding/>
+            <device_unicast_latency/>
+            <clock/>
+            <txchannel_names/>
+            <txflows/>
+            <rxchannel_names/>
+            <rxchannel_subscriptions/>
+            <rxflows/>
+        </captureInfo>
+        <name>AMX-ENC-WP-Booth</name>
+        <default_name>AMX-ENC-8b8160</default_name>
+        <instance_id>
+            <device_id>00190BFFFE8B8160</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>4861726D616E0000</manufacturer_id>
+        <manufacturer_name>HARMAN Professional</manufacturer_name>
+        <model_id>4E53657269657300</model_id>
+        <model_name>AMX N2615D</model_name>
+        <model_version>2.0.0</model_version>
+        <device_type>41565841524D3332</device_type>
+        <device_type_string>Dante AV-X</device_type_string>
+        <friendly_name>AMX-ENC-WP-Booth</friendly_name>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>3000</unicast_latency>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <clock>
+            <subdomain_name>_DFLT</subdomain_name>
+            <v1_unicast_delay_requests>false</v1_unicast_delay_requests>
+            <v2_unicast_delay_requests>false</v2_unicast_delay_requests>
+            <v1_enabled>true</v1_enabled>
+            <v2_enabled>false</v2_enabled>
+        </clock>
+    </device>
+    <device>
+        <captureInfo>
+            <device_name/>
+            <device_samplerate/>
+            <device_encoding/>
+            <device_unicast_latency/>
+            <clock/>
+            <txchannel_names/>
+            <txflows/>
+            <rxchannel_names/>
+            <rxchannel_subscriptions/>
+            <rxflows/>
+        </captureInfo>
+        <name>AMX-ENC-WP-Cafe</name>
+        <default_name>AMX-ENC-8b8082</default_name>
+        <instance_id>
+            <device_id>00190BFFFE8B8082</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>4861726D616E0000</manufacturer_id>
+        <manufacturer_name>HARMAN Professional</manufacturer_name>
+        <model_id>4E53657269657300</model_id>
+        <model_name>AMX N2615D</model_name>
+        <model_version>2.0.0</model_version>
+        <device_type>41565841524D3332</device_type>
+        <device_type_string>Dante AV-X</device_type_string>
+        <friendly_name>AMX-ENC-WP-Cafe</friendly_name>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>3000</unicast_latency>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <clock>
+            <subdomain_name>_DFLT</subdomain_name>
+            <v1_unicast_delay_requests>false</v1_unicast_delay_requests>
+            <v2_unicast_delay_requests>false</v2_unicast_delay_requests>
+            <v1_enabled>true</v1_enabled>
+            <v2_enabled>false</v2_enabled>
+        </clock>
+    </device>
+    <device>
+        <captureInfo>
+            <device_name/>
+            <device_samplerate/>
+            <device_encoding/>
+            <device_unicast_latency/>
+            <clock/>
+            <txchannel_names/>
+            <txflows/>
+            <rxchannel_names/>
+            <rxchannel_subscriptions/>
+            <rxflows/>
+        </captureInfo>
+        <name>AMX-ENC-WP-TA</name>
+        <default_name>AMX-ENC-8b8083</default_name>
+        <instance_id>
+            <device_id>00190BFFFE8B8083</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>4861726D616E0000</manufacturer_id>
+        <manufacturer_name>HARMAN Professional</manufacturer_name>
+        <model_id>4E53657269657300</model_id>
+        <model_name>AMX N2615D</model_name>
+        <model_version>2.0.0</model_version>
+        <device_type>41565841524D3332</device_type>
+        <device_type_string>Dante AV-X</device_type_string>
+        <friendly_name>AMX-ENC-WP-TA</friendly_name>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>3000</unicast_latency>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <clock>
+            <subdomain_name>_DFLT</subdomain_name>
+            <v1_unicast_delay_requests>false</v1_unicast_delay_requests>
+            <v2_unicast_delay_requests>false</v2_unicast_delay_requests>
+            <v1_enabled>true</v1_enabled>
+            <v2_enabled>false</v2_enabled>
+        </clock>
+    </device>
+    <device>
+        <captureInfo>
+            <device_name/>
+            <device_samplerate/>
+            <device_encoding/>
+            <device_unicast_latency/>
+            <clock/>
+            <txchannel_names/>
+            <txflows/>
+            <rxchannel_names/>
+            <rxchannel_subscriptions/>
+            <rxflows/>
+        </captureInfo>
+        <name>Core-Stage</name>
+        <default_name>Core-Stage</default_name>
+        <instance_id>
+            <device_id>006074FFFEEF8FF0</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>515343417564696F</manufacturer_id>
+        <manufacturer_name>QSC</manufacturer_name>
+        <model_id>436F726500000000</model_id>
+        <model_name>Q-SYS Core 110f</model_name>
+        <model_version>2.0.0</model_version>
+        <device_type>4465705173630000</device_type>
+        <device_type_string>Q-SYS Software-based Dante</device_type_string>
+        <friendly_name>Core-Stage</friendly_name>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>2000</unicast_latency>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>03 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>04 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="5" mediaType="audio">
+            <label>05 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="6" mediaType="audio">
+            <label>06 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="7" mediaType="audio">
+            <label>07 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="8" mediaType="audio">
+            <label>08 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="9" mediaType="audio">
+            <label>09 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="10" mediaType="audio">
+            <label>10 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="11" mediaType="audio">
+            <label>11 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="12" mediaType="audio">
+            <label>12 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="13" mediaType="audio">
+            <label>13 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="14" mediaType="audio">
+            <label>14 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="15" mediaType="audio">
+            <label>15 Software-Dante-TX-1</label>
+        </txchannel>
+        <txchannel danteId="16" mediaType="audio">
+            <label>16 Software-Dante-TX-1</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>01 Software-Dante-RX-1</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>AllenHth-Avantis</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>02 Software-Dante-RX-1</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>AllenHth-Avantis</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="3" mediaType="audio">
+            <name>03 Software-Dante-RX-1</name>
+            <subscribed_channel>03</subscribed_channel>
+            <subscribed_device>AllenHth-Avantis</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="4" mediaType="audio">
+            <name>04 Software-Dante-RX-1</name>
+            <subscribed_channel>04</subscribed_channel>
+            <subscribed_device>AllenHth-Avantis</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="5" mediaType="audio">
+            <name>05 Software-Dante-RX-1</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>AMX-ENC-WP-Cafe</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="6" mediaType="audio">
+            <name>06 Software-Dante-RX-1</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>AMX-ENC-WP-Cafe</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="7" mediaType="audio">
+            <name>07 Software-Dante-RX-1</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>AMX-ENC-WP-TA</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="8" mediaType="audio">
+            <name>08 Software-Dante-RX-1</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>AMX-ENC-WP-TA</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="9" mediaType="audio">
+            <name>09 Software-Dante-RX-1</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>AMX-ENC-WP-Booth</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="10" mediaType="audio">
+            <name>10 Software-Dante-RX-1</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>AMX-ENC-WP-Booth</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="11" mediaType="audio">
+            <name>11 Software-Dante-RX-1</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>AMX-ENC-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="12" mediaType="audio">
+            <name>12 Software-Dante-RX-1</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>AMX-ENC-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="13" mediaType="audio">
+            <name>13 Software-Dante-RX-1</name>
+        </rxchannel>
+        <rxchannel danteId="14" mediaType="audio">
+            <name>14 Software-Dante-RX-1</name>
+        </rxchannel>
+        <rxchannel danteId="15" mediaType="audio">
+            <name>15 Software-Dante-RX-1</name>
+        </rxchannel>
+        <rxchannel danteId="16" mediaType="audio">
+            <name>16 Software-Dante-RX-1</name>
+        </rxchannel>
+        <clock>
+            <subdomain_name>_DFLT</subdomain_name>
+            <v1_unicast_delay_requests>false</v1_unicast_delay_requests>
+            <v2_unicast_delay_requests>false</v2_unicast_delay_requests>
+            <v1_enabled>true</v1_enabled>
+            <v2_enabled>false</v2_enabled>
+        </clock>
+    </device>
+    <device>
+        <captureInfo>
+            <device_name/>
+            <device_switch_vlan/>
+            <interface_ipv4_addresses/>
+            <device_samplerate/>
+            <device_encoding/>
+            <device_unicast_latency/>
+            <rtp/>
+            <clock/>
+            <clock_priority/>
+            <txchannel_names/>
+            <txflows/>
+            <rxchannel_names/>
+            <rxchannel_subscriptions/>
+            <rxflows/>
+        </captureInfo>
+        <name>db-5D-TheatreArts</name>
+        <default_name>db-5D-9abd05</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE9ABD05</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>7461746C74640000</manufacturer_id>
+        <manufacturer_name>d&amp;b audiotechnik</manufacturer_name>
+        <model_id>0000000700000001</model_id>
+        <model_name>5D</model_name>
+        <model_version>1.0.3</model_version>
+        <model_version_string>1.0.3</model_version_string>
+        <device_type>556C74696D6F3458</device_type>
+        <device_type_string>UltimoX4</device_type_string>
+        <friendly_name>db-5D-TheatreArts</friendly_name>
+        <switch_vlan value="1"/>
+        <preferred_master value="false"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.200.76</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.200.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>DT1</name>
+            <subscribed_channel>01 Software-Dante-TX-1</subscribed_channel>
+            <subscribed_device>Core-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>DT2</name>
+            <subscribed_channel>02 Software-Dante-TX-1</subscribed_channel>
+            <subscribed_device>Core-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="3" mediaType="audio">
+            <name>DT3</name>
+            <subscribed_channel>03 Software-Dante-TX-1</subscribed_channel>
+            <subscribed_device>Core-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="4" mediaType="audio">
+            <name>DT4</name>
+        </rxchannel>
+        <rtp>
+            <interop_mode>none</interop_mode>
+            <aes67_multicast_address_prefix>4014276608</aes67_multicast_address_prefix>
+        </rtp>
+        <clock>
+            <subdomain_name>_DFLT</subdomain_name>
+            <v1_unicast_delay_requests>false</v1_unicast_delay_requests>
+            <v2_unicast_delay_requests>false</v2_unicast_delay_requests>
+            <v1_enabled>true</v1_enabled>
+            <v2_enabled>false</v2_enabled>
+        </clock>
+        <clock_priority>
+            <preferred>false</preferred>
+            <follower_only>false</follower_only>
+        </clock_priority>
+    </device>
+    <device>
+        <captureInfo>
+            <device_name/>
+            <device_switch_vlan/>
+            <interface_ipv4_addresses/>
+            <device_samplerate/>
+            <device_unicast_latency/>
+            <clock/>
+            <clock_priority/>
+            <txchannel_names/>
+            <txflows/>
+            <rxchannel_names/>
+            <rxchannel_subscriptions/>
+            <rxflows/>
+        </captureInfo>
+        <name>DS10-2d4332</name>
+        <default_name>DS10-2d4332</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE2D4332</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>6462617564696F00</manufacturer_id>
+        <manufacturer_name>d&amp;b audiotechnik GmbH &amp; Co. KG.</manufacturer_name>
+        <model_id>0000000600000002</model_id>
+        <model_name>DS10 Audio Network Bridge</model_name>
+        <model_version>1.0.1</model_version>
+        <model_version_string>1.0.1</model_version_string>
+        <device_type>426B6C796E330000</device_type>
+        <device_type_string>Brooklyn-3</device_type_string>
+        <friendly_name>DS10-2d4332</friendly_name>
+        <switch_vlan value="1"/>
+        <preferred_master value="false"/>
+        <samplerate>48000</samplerate>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.200.75</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.200.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>Input 1</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>Input 2</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>Input 3</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>Input 4</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>Front - Output 1</name>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>Front - Output 2</name>
+        </rxchannel>
+        <rxchannel danteId="3" mediaType="audio">
+            <name>Front - Output 3</name>
+        </rxchannel>
+        <rxchannel danteId="4" mediaType="audio">
+            <name>Front - Output 4</name>
+        </rxchannel>
+        <rxchannel danteId="5" mediaType="audio">
+            <name>Back - Output 5</name>
+            <subscribed_channel>04 Software-Dante-TX-1</subscribed_channel>
+            <subscribed_device>Core-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="6" mediaType="audio">
+            <name>Back - Output 6</name>
+            <subscribed_channel>05 Software-Dante-TX-1</subscribed_channel>
+            <subscribed_device>Core-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="7" mediaType="audio">
+            <name>Back - Output 7</name>
+            <subscribed_channel>06 Software-Dante-TX-1</subscribed_channel>
+            <subscribed_device>Core-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="8" mediaType="audio">
+            <name>Back - Output 8</name>
+            <subscribed_channel>07 Software-Dante-TX-1</subscribed_channel>
+            <subscribed_device>Core-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="9" mediaType="audio">
+            <name>Back - Output 9</name>
+            <subscribed_channel>08 Software-Dante-TX-1</subscribed_channel>
+            <subscribed_device>Core-Stage</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="10" mediaType="audio">
+            <name>Back - Output 10</name>
+        </rxchannel>
+        <rxchannel danteId="11" mediaType="audio">
+            <name>Back - Output 11</name>
+        </rxchannel>
+        <rxchannel danteId="12" mediaType="audio">
+            <name>Back - Output 12</name>
+        </rxchannel>
+        <rxchannel danteId="13" mediaType="audio">
+            <name>Back - Output 13</name>
+        </rxchannel>
+        <rxchannel danteId="14" mediaType="audio">
+            <name>Back - Output 14</name>
+        </rxchannel>
+        <rxchannel danteId="15" mediaType="audio">
+            <name>Back - Output 15</name>
+        </rxchannel>
+        <rxchannel danteId="16" mediaType="audio">
+            <name>Back - Output 16</name>
+        </rxchannel>
+        <clock>
+            <subdomain_name>_DFLT</subdomain_name>
+            <v1_unicast_delay_requests>false</v1_unicast_delay_requests>
+            <v2_unicast_delay_requests>false</v2_unicast_delay_requests>
+            <v1_enabled>true</v1_enabled>
+            <v2_enabled>false</v2_enabled>
+        </clock>
+        <clock_priority>
+            <preferred>false</preferred>
+            <follower_only>false</follower_only>
+        </clock_priority>
+    </device>
+    <device>
+        <captureInfo>
+            <device_name/>
+            <interface_ipv4_addresses/>
+            <device_samplerate/>
+            <device_encoding/>
+            <device_unicast_latency/>
+            <rtp/>
+            <clock/>
+            <clock_priority/>
+            <txchannel_names/>
+            <txflows/>
+            <rxchannel_names/>
+            <rxchannel_subscriptions/>
+            <rxflows/>
+        </captureInfo>
+        <name>FMT55CD-d184c9</name>
+        <default_name>FMT55CD-d184c9</default_name>
+        <instance_id>
+            <device_id>001DC1FFFED184C9</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>57696C6C69616D73</manufacturer_id>
+        <manufacturer_name>Williams AV</manufacturer_name>
+        <model_id>5043423330305800</model_id>
+        <model_name>FM+ Dante Interface</model_name>
+        <model_version>1.0.0</model_version>
+        <model_version_string>1.0.0</model_version_string>
+        <device_type>556C74696D6F5800</device_type>
+        <device_type_string>UltimoX2</device_type_string>
+        <friendly_name>FMT55CD-d184c9</friendly_name>
+        <preferred_master value="false"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.200.60</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.200.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>CH 1</name>
+            <subscribed_channel>Analog In 1</subscribed_channel>
+            <subscribed_device>unD4I-0a55c6</subscribed_device>
+        </rxchannel>
+        <rtp>
+            <interop_mode>none</interop_mode>
+        </rtp>
+        <clock>
+            <subdomain_name>_DFLT</subdomain_name>
+            <v1_unicast_delay_requests>false</v1_unicast_delay_requests>
+            <v2_unicast_delay_requests>false</v2_unicast_delay_requests>
+            <v1_enabled>true</v1_enabled>
+            <v2_enabled>false</v2_enabled>
+        </clock>
+        <clock_priority>
+            <preferred>false</preferred>
+        </clock_priority>
+    </device>
+    <device>
+        <captureInfo>
+            <device_name/>
+            <interface_ipv4_addresses/>
+            <device_samplerate/>
+            <device_clock_pullup/>
+            <device_encoding/>
+            <device_unicast_latency/>
+            <rtp/>
+            <clock/>
+            <clock_priority/>
+            <txchannel_names/>
+            <txflows/>
+            <rxchannel_names/>
+            <rxchannel_subscriptions/>
+            <rxflows/>
+        </captureInfo>
+        <name>N4321D-9d5893</name>
+        <default_name>N4321D-9d5893</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE9D5893</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>4379707265737300</manufacturer_id>
+        <manufacturer_name>AMX</manufacturer_name>
+        <model_id>0000000000000001</model_id>
+        <model_name>N4321D-SA</model_name>
+        <model_version>1.0.1</model_version>
+        <device_type>556C74696D6F3458</device_type>
+        <device_type_string>UltimoX4</device_type_string>
+        <friendly_name>N4321D-9d5893</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>16</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="dynamic"/>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>TX L</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>TX R</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>RX L</name>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>RX R</name>
+        </rxchannel>
+        <rtp>
+            <interop_mode>none</interop_mode>
+            <aes67_multicast_address_prefix>4014276608</aes67_multicast_address_prefix>
+        </rtp>
+        <clock>
+            <subdomain_name>_DFLT</subdomain_name>
+            <v1_unicast_delay_requests>false</v1_unicast_delay_requests>
+            <v2_unicast_delay_requests>false</v2_unicast_delay_requests>
+            <v1_enabled>true</v1_enabled>
+            <v2_enabled>false</v2_enabled>
+        </clock>
+        <clock_priority>
+            <preferred>false</preferred>
+            <follower_only>false</follower_only>
+        </clock_priority>
+    </device>
+    <device>
+        <captureInfo>
+            <device_name/>
+            <txchannel_names/>
+            <txflows/>
+            <rxchannel_names/>
+            <rxchannel_subscriptions/>
+            <rxflows/>
+        </captureInfo>
+        <name>N4321D-9d589a</name>
+        <instance_id>
+            <device_id>001DC1FFFE9D589A</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <friendly_name>N4321D-9d589a</friendly_name>
+    </device>
+</preset>
